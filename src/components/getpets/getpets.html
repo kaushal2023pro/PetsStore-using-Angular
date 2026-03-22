@@ -1,0 +1,23 @@
+<br>
+<h1>Pets</h1>
+
+@for(pet of (data$ | async)?.pets; track $index) {
+<br>
+<mat-card class="example-card" appearance="outlined">
+  <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title>{{pet.name}}</mat-card-title>
+    <mat-card-subtitle>{{pet.category}}</mat-card-subtitle>
+  </mat-card-header>
+  <img mat-card-image [src]="pet.photoUrls" [alt]="pet.category">
+  <mat-card-content>
+    <p>
+      {{pet.tags}}
+    </p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button [routerLink]="['/updatepet', pet._id]" matButton (click)="updatePet(pet._id)">Update</button>
+    <button matButton (click)="deletePet(pet._id)">Delete</button>
+  </mat-card-actions>
+</mat-card>
+}

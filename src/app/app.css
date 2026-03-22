@@ -1,0 +1,20 @@
+.container {
+  height: 100vh;
+}
+
+.sidenav {
+  width: 220px;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.sidenav button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.content {
+  padding: 20px;
+}

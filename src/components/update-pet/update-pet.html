@@ -1,0 +1,48 @@
+<br>
+<h1>Update New Pet</h1>
+<br>
+
+<form>
+  <mat-form-field>
+    <mat-label>Name</mat-label>
+    <input matInput [(ngModel)]="pet.name" name="name">
+  </mat-form-field>
+
+  <br>
+
+  <mat-form-field>
+    <mat-label>Category</mat-label>
+    <input matInput [(ngModel)]="pet.category" name="category">
+  </mat-form-field>
+
+  <br>
+
+  <mat-form-field>
+    <mat-label>Photo Url</mat-label>
+    <input matInput [(ngModel)]="pet.photoUrls" name="photoUrls">
+  </mat-form-field>
+
+  <br>
+
+  <mat-form-field>
+    <mat-label>Status</mat-label>
+    <mat-select [(ngModel)]="pet.status" name="status">
+      <mat-option value="available">Available</mat-option>
+      <mat-option value="pending">Pending</mat-option>
+      <mat-option value="sold">Sold</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <br>
+
+  <mat-form-field>
+    <mat-label>Tags</mat-label>
+    <input matInput [(ngModel)]="pet.tags" name="tags">
+  </mat-form-field>
+
+  <br>
+
+  <button mat-raised-button color="primary" type="submit">
+    Update
+  </button>
+</form>

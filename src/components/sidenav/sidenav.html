@@ -1,0 +1,17 @@
+<mat-drawer-container class="example-container">
+
+  <!-- SIDENAV -->
+  <mat-drawer #drawer class="example-sidenav" mode="side" opened>
+
+    <h3>Menu</h3>
+
+  </mat-drawer>
+
+  <!-- CONTENT AREA -->
+  <div class="example-sidenav-content">
+    <button mat-raised-button color="primary" (click)="drawer.toggle()">
+      Toggle Menu
+    </button>
+  </div>
+
+</mat-drawer-container>

@@ -1,0 +1,23 @@
+.example-container {
+  height: 100vh;
+}
+
+.example-sidenav {
+  width: 220px;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.example-sidenav button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.example-sidenav-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}

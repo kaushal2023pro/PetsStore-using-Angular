@@ -1,0 +1,24 @@
+<app-navbar (menuClick)="drawer.toggle()"></app-navbar>
+
+<mat-drawer-container class="container">
+
+  <!-- SIDENAV -->
+  <mat-drawer #drawer class="sidenav" mode="side">
+
+    <h3>Menu</h3>
+    <br>
+
+    <button mat-button routerLink="/getpets">Get Pets</button>
+    <button mat-button routerLink="/addnewpet">Add New Pet</button>
+    <button mat-button routerLink="/updatepet">Update Pet</button>
+    <button mat-button>Delete Pet</button>
+    <button mat-button routerLink="/login">Login</button>
+
+  </mat-drawer>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <router-outlet />
+  </div>
+
+</mat-drawer-container>
